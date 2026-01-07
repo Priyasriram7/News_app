@@ -1,38 +1,60 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* App Container */
 .App {
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+  padding: 30px;
+  background: #f4f6fb;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+}
+
+/* Heading */
+.App h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 35px;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #2563eb, #050143, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Buttons */
+.button-group {
+  margin-bottom: 30px;
+}
+
+.App button {
+  padding: 12px 26px;
+  margin: 8px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
   color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
-.App-link {
-  color: #61dafb;
+.App button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.4);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+/* Active Button */
+.App button.active {
+  background: linear-gradient(135deg, #072048, #04173e);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .App button {
+    width: 90%;
   }
 }
